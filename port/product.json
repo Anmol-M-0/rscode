@@ -122,8 +122,7 @@
 			"scmActionButton",
 			"scmSelectedProvider",
 			"scmValidation",
-			"textSearchProvider",
-			"timeline"
+			"textSearchProvider"
 		],
 		"ms-vscode-remote.remote-wsl": [
 			"resolvers",
@@ -175,8 +174,6 @@
 		],
 		"GitHub.vscode-pull-request-github": [
 			"activeComment",
-			"agentSessionsWorkspace",
-			"agentsWindowActivation",
 			"authIssuers",
 			"chatContextProvider",
 			"chatParticipantAdditions",
@@ -219,7 +216,6 @@
 			"devDeviceId"
 		],
 		"GitHub.copilot-chat": [
-			"agentSessionsWorkspace",
 			"agentsWindowConfiguration",
 			"interactive",
 			"terminalDataWriteEvent",
@@ -303,8 +299,7 @@
 			"workspaceTrust",
 			"scmSelectedProvider",
 			"scmValidation",
-			"textSearchProvider",
-			"timeline"
+			"textSearchProvider"
 		],
 		"ms-python.vscode-pylance": [
 			"terminalShellEnv",
